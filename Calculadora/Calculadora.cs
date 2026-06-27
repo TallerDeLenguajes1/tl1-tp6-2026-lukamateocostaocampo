@@ -1,4 +1,4 @@
-namespace Calculadora;
+namespace CalculadoraTp6;
 public static class Calculadora
 {
     public static int Sumar(int a, int b)

@@ -1,4 +1,4 @@
-﻿using Calculadora;
+﻿using CalculadoraTp6;
 
 Console.WriteLine("Hello, World!");
 
@@ -13,7 +13,6 @@ Console.WriteLine("valor de b:"+b);
 
 // ------------- Ejercicio 1 -------------
 
-a = 0;
 string? lectura;
 Console.WriteLine("Ingrese un número a invertir (positivo):");
 lectura = Console.ReadLine();
@@ -28,7 +27,7 @@ if (resultado && a > 0) {
         a /= 10;
         i++;
     }
-    Console.WriteLine($"El numero invertido resultante es {aux}");
+    Console.WriteLine($"El numero invertido resultante es {aux}\n");
 } else
 {
     Console.WriteLine("El valor ingresado no es un número, o bien no es positivo.");
@@ -37,7 +36,7 @@ if (resultado && a > 0) {
 // ------------- Ejercicio 2 y 3 -------------
 
 
-Calculadora.Calculadora.MostrarMenuOpciones();
+Calculadora.MostrarMenuOpciones();
 
 lectura = Console.ReadLine();
 resultado = int.TryParse(lectura, out int opcion);
@@ -49,46 +48,46 @@ while ( resultado && opcion != 0) {
         {
             case 1:
                 Console.WriteLine("Seleccione el primer numero: ");
-                a = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                a = Calculadora.Controlar(Console.ReadLine());
 
                 Console.WriteLine("Seleccione el segundo numero: ");
-                b = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                b = Calculadora.Controlar(Console.ReadLine());
 
-                Console.WriteLine($"Resultado de la suma entre {a} y {b}: {Calculadora.Calculadora.Sumar(a, b)}");
+                Console.WriteLine($"Resultado de la suma entre {a} y {b}: {Calculadora.Sumar(a, b)}");
                 break;
 
             case 2:
                 Console.WriteLine("Seleccione el primer numero: ");
-                a = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                a = Calculadora.Controlar(Console.ReadLine());
 
                 Console.WriteLine("Seleccione el segundo numero: ");
-                b = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                b = Calculadora.Controlar(Console.ReadLine());
 
-                Console.WriteLine($"Resultado de la resta entre {a} y {b}: {Calculadora.Calculadora.Restar(a, b)}");
+                Console.WriteLine($"Resultado de la resta entre {a} y {b}: {Calculadora.Restar(a, b)}");
                 break;
 
             case 3:
                 Console.WriteLine("Seleccione el primer numero: ");
-                a = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                a = Calculadora.Controlar(Console.ReadLine());
 
                 Console.WriteLine("Seleccione el segundo numero: ");
-                b = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                b = Calculadora.Controlar(Console.ReadLine());
 
-                Console.WriteLine($"Resultado de la multiplicacion entre {a} y {b}: {Calculadora.Calculadora.Multiplicar(a, b)}");
+                Console.WriteLine($"Resultado de la multiplicacion entre {a} y {b}: {Calculadora.Multiplicar(a, b)}");
                 break;
 
             case 4:
                 Console.WriteLine("Seleccione el primer numero: ");
-                a = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                a = Calculadora.Controlar(Console.ReadLine());
 
                 Console.WriteLine("Seleccione el segundo numero: ");
-                b = Calculadora.Calculadora.Controlar(Console.ReadLine());
+                b = Calculadora.Controlar(Console.ReadLine());
 
-                Console.WriteLine($"Resultado de la division entre {a} y {b}: {Calculadora.Calculadora.Dividir(a, b)}");
+                Console.WriteLine($"Resultado de la division entre {a} y {b}: {Calculadora.Dividir(a, b)}");
                 break;
                 
         }
-        Calculadora.Calculadora.MostrarMenuOpciones();
+        Calculadora.MostrarMenuOpciones();
         lectura = Console.ReadLine();
         resultado = int.TryParse(lectura, out opcion);
 

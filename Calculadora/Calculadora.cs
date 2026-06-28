@@ -1,6 +1,25 @@
-namespace Tp6;
+namespace CalculadoraTp6;
 public static class Calculadora
 {
+    public static int Sumar(int a, int b)
+    {
+        return a + b;
+    }
+
+    public static int Restar(int a, int b)
+    {
+        return a - b;
+    }
+
+    public static int Multiplicar(int a, int b)
+    {
+        return a * b;
+    }
+
+    public static int Dividir(int a, int b)
+    {
+        return a / b;
+    }
     public static int Absoluto(int x) { return Math.Abs(x); }
     public static int Cuadrado(int x) { return x*x; }
     public static int Raiz(int x) { return (int)Math.Sqrt(x); }
@@ -21,12 +40,10 @@ public static class Calculadora
     {
     Console.WriteLine("---------- Calculadora -----------\n");
     Console.WriteLine("Operaciones Disponibles:");
-    Console.WriteLine("1. Valor Absoluto");
-    Console.WriteLine("2. Elevar al Cuadrado");
-    Console.WriteLine("3. Raiz Cuadrada");
-    Console.WriteLine("4. Seno del Numero");
-    Console.WriteLine("5. Coseno del Numero");
-    Console.WriteLine("6. Parte Entera del Numero");
+    Console.WriteLine("1. Suma (+)");
+    Console.WriteLine("2. Resta (-)");
+    Console.WriteLine("3. Multiplicación (x)");
+    Console.WriteLine("4. División (/)");
     Console.WriteLine("0. Salir de la Calculadora\n");
     Console.WriteLine("Seleccione la opción que desea realizar: ");
     }
@@ -40,4 +57,5 @@ public static class Calculadora
                     }
                 return a;
     }
+
 }

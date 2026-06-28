@@ -1,4 +1,4 @@
-﻿using CalculadoraTp6;
+using CalculadoraTp6;
 
 Console.WriteLine("Hello, World!");
 
@@ -42,7 +42,7 @@ lectura = Console.ReadLine();
 resultado = int.TryParse(lectura, out int opcion);
 while ( resultado && opcion != 0) {
 
-    if (opcion >= 0 && opcion <=4)
+    if (opcion >= 1 && opcion <=10)
     {
         switch(opcion)
         {
@@ -84,6 +84,36 @@ while ( resultado && opcion != 0) {
                 b = Calculadora.Controlar(Console.ReadLine());
 
                 Console.WriteLine($"Resultado de la division entre {a} y {b}: {Calculadora.Dividir(a, b)}");
+                break;
+             case 5:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Valor absoluto de {a}: {Calculadora.Absoluto(a)}");
+                break;
+            case 6:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Resultado de elevar {a} al cuadrado: {Calculadora.Cuadrado(a)}");
+                break;
+            case 7:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Resultado de la raiz cuadrada de {a}: {Calculadora.Raiz(a)}");
+                break;
+            case 8:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Resultado del seno de {a}: {Calculadora.Seno(a)}");
+                break;
+            case 9:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Resultado del coseno de {a}: {Calculadora.Coseno(a)}");
+                break;
+            case 10:
+                Console.WriteLine("Seleccione el numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+                Console.WriteLine($"Parte entera de {a}: {Calculadora.ParteEntera(a)}");
                 break;
                 
         }

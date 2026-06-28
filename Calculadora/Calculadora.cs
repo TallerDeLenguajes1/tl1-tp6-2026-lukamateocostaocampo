@@ -20,6 +20,21 @@ public static class Calculadora
     {
         return a / b;
     }
+    public static int Absoluto(int x) { return Math.Abs(x); }
+    public static int Cuadrado(int x) { return x*x; }
+    public static int Raiz(int x) { return (int)Math.Sqrt(x); }
+    public static int Seno(int x) { return (int)Math.Sin(x); }
+    public static int Coseno(int x) { return (int)Math.Cos(x); }
+    public static int ParteEntera(double x) {return (int)x; }
+
+    public static int max(int x, int y)
+    {
+        return (x >= y) ? x : y;
+    }
+    public static int min(int x, int y)
+    {
+        return (x <= y) ? x : y;
+    }
 
     public static void MostrarMenuOpciones()
     {

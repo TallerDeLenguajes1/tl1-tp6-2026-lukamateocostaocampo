@@ -42,7 +42,7 @@ lectura = Console.ReadLine();
 resultado = int.TryParse(lectura, out int opcion);
 while ( resultado && opcion != 0) {
 
-    if (opcion >= 1 && opcion <=10)
+    if (opcion >= 1 && opcion <=12)
     {
         switch(opcion)
         {
@@ -114,6 +114,24 @@ while ( resultado && opcion != 0) {
                 Console.WriteLine("Seleccione el numero: ");
                 a = Calculadora.Controlar(Console.ReadLine());
                 Console.WriteLine($"Parte entera de {a}: {Calculadora.ParteEntera(a)}");
+                break;
+            case 11:
+                Console.WriteLine("Seleccione el primer numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+
+                Console.WriteLine("Seleccione el segundo numero: ");
+                b = Calculadora.Controlar(Console.ReadLine());
+
+                Console.WriteLine($"El minimo entre {a} y {b} es: {Calculadora.Min(a, b)}");
+                break;
+            case 12:
+                Console.WriteLine("Seleccione el primer numero: ");
+                a = Calculadora.Controlar(Console.ReadLine());
+
+                Console.WriteLine("Seleccione el segundo numero: ");
+                b = Calculadora.Controlar(Console.ReadLine());
+
+                Console.WriteLine($"El maximo entre {a} y {b} es: {Calculadora.Max(a, b)}");
                 break;
                 
         }

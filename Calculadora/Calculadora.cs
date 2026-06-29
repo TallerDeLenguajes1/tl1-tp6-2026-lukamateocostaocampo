@@ -27,23 +27,32 @@ public static class Calculadora
     public static int Coseno(int x) { return (int)Math.Cos(x); }
     public static int ParteEntera(double x) {return (int)x; }
 
-    public static int max(int x, int y)
+    public static int Max(int x, int y)
     {
         return (x >= y) ? x : y;
     }
-    public static int min(int x, int y)
+    public static int Min(int x, int y)
     {
         return (x <= y) ? x : y;
     }
 
     public static void MostrarMenuOpciones()
     {
-    Console.WriteLine("---------- Calculadora -----------\n");
+    Console.WriteLine("\n---------- Calculadora -----------\n");
     Console.WriteLine("Operaciones Disponibles:");
     Console.WriteLine("1. Suma (+)");
     Console.WriteLine("2. Resta (-)");
     Console.WriteLine("3. Multiplicación (x)");
     Console.WriteLine("4. División (/)");
+
+    Console.WriteLine("5. Valor Absoluto de un Numero");
+    Console.WriteLine("6. Cuadrado de un Numero");
+    Console.WriteLine("7. Raiz cuadrada de un Numero");
+    Console.WriteLine("8. Seno de un Numero");
+    Console.WriteLine("9. Coseno de un Numero");
+    Console.WriteLine("10. Parte Entera de un Numero");
+    Console.WriteLine("11. Minimo entre dos Numeros");
+    Console.WriteLine("12. Maximo entre dos Numeros");
     Console.WriteLine("0. Salir de la Calculadora\n");
     Console.WriteLine("Seleccione la opción que desea realizar: ");
     }
